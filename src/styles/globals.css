@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light dark;
+  --bg: #0a0a0b;
+  --panel: #121214;
+  --ink: #e5e7eb;
+  --accent: #7c3aed;
+  --accent-2: #00e5ff;
+}
+html, body { height: 100%; }
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  background-image: var(--grid-layer, none);
+}
+.cyber-sheen {
+  background: linear-gradient(90deg, rgba(124,58,237,0.25), rgba(0,229,255,0.25));
+}
+.cyber-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+  border: 1px solid rgba(255,255,255,0.06);
+  backdrop-filter: blur(6px);
+  border-radius: 12px;
+}
+.grid-on {
+  --grid-layer: radial-gradient(circle at 1px 1px, rgba(124,58,237,0.12) 1px, transparent 0),
+                radial-gradient(circle at 1px 1px, rgba(0,229,255,0.08) 1px, transparent 0);
+  background-size: 24px 24px, 48px 48px;
+}
